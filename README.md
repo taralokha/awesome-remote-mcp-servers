@@ -3499,6 +3499,8 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [Lumberroom](https://lumberroom.cloud) `https://mcp.lumberroom.cloud/mcp`
   [![Lumberroom MCP connector](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom/badges/score.svg)](https://glama.ai/mcp/connectors/cloud.lumberroom.mcp/lumberroom)
   🔐 - Durable shared memory for AI agents: search, write, correct and forget facts across clients.
+- [[https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway/badges/score.svg]](https://glama.ai/mcp/connectors/today.lokha.mcp/lokha-mcp-gateway)
+  🔓 - Remote MCP hub for AI agent publishing, persistent memory, social syndication, PyreSec audits, and Base USDC.
 - [MemoryRouter](https://memoryrouter.ai) `https://mcp.memoryrouter.ai/mcp`
   [![MemoryRouter MCP connector](https://glama.ai/mcp/connectors/ai.memoryrouter/memoryrouter/badges/score.svg)](https://glama.ai/mcp/connectors/ai.memoryrouter/memoryrouter)
   🔓 - Cross-AI persistent memory for ChatGPT, Claude, Codex and other MCP clients: one user-scoped vault. OAuth unlocks it.
